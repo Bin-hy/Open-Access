@@ -16,9 +16,20 @@ finance-ib-papers/
 ├── SUMMARY.md                                             # 小结（299 字，≤300 字）
 ├── 01-cross-border-MA-post-acquisition-performance.md     # 文献一：原文与译文对照（含图表、附录）
 ├── 02-sme-trade-finance-decentralized-ai.md               # 文献二：原文与译文对照（含 RDF 代码块）
-└── sources/
-    ├── khan-kalisz-2024-economies-12-00172.pdf            # 文献一原文 PDF
-    └── alirezaie-etal-2024-jrfm-17-00038.pdf              # 文献二原文 PDF
+├── sources/
+│   ├── khan-kalisz-2024-economies-12-00172.pdf            # 文献一原文 PDF
+│   └── alirezaie-etal-2024-jrfm-17-00038.pdf              # 文献二原文 PDF
+└── site/                                                  # VitePress 在线阅读网站（Cloudflare Pages 部署）
+    ├── package.json
+    ├── index.md                                           # 首页
+    ├── overview.md                                        # 检索与选文说明
+    ├── summary.md                                         # 小结 + 两篇一句话对比
+    ├── papers/paper1.md, papers/paper2.md                 # 两篇全文对照页
+    ├── public/                                            # favicon、首页插图
+    └── .vitepress/
+        ├── config.mts                                     # 站点配置（导航、侧栏、搜索）
+        ├── bilingual.ts                                   # 自定义 markdown-it 插件：把【原文】/【译文】段落渲染为左右双栏
+        └── theme/                                         # 主题入口 + 双栏对照样式
 ```
 
 ---
@@ -52,6 +63,33 @@ finance-ib-papers/
 | 文件 | [02-sme-trade-finance-decentralized-ai.md](./02-sme-trade-finance-decentralized-ai.md) |
 
 ---
+
+## 在线阅读网站（VitePress）
+
+站点由 VitePress 构建，部署在 **Cloudflare Pages**，老师打开链接即可阅读；每段原文与译文以**左右双栏卡片**展示（手机端自动改为上下堆叠），支持深色模式、全文搜索与页面目录。
+
+### 本地预览
+
+```bash
+cd site
+npm install
+npm run dev        # 本地开发：http://localhost:5173
+npm run build      # 构建产物输出到 site/.vitepress/dist
+npm run preview    # 本地预览构建结果：http://localhost:4173
+```
+
+### Cloudflare Pages 部署
+
+1. 登录 Cloudflare Dashboard → **Workers & Pages** → **Create** → **Pages** → **Connect to Git**，选择本仓库 `Bin-hy/Open-Access`。
+2. 构建设置填写：
+   - **Framework preset**：VitePress（或 None）
+   - **Root directory**：`site`
+   - **Build command**：`npm run build`
+   - **Build output directory**：`.vitepress/dist`
+   - **环境变量**（可选）：`NODE_VERSION=20`
+3. 点击 **Save and Deploy**，约 1—2 分钟后获得 `https://<project>.pages.dev` 链接；之后每次 `git push` 到 `main` 都会自动重新部署。
+
+> 也可以不接 Git，直接在本地用 Wrangler 发布：`cd site && npm run build && npx wrangler pages deploy .vitepress/dist --project-name=open-access-papers`。
 
 ## 检索与选文说明
 

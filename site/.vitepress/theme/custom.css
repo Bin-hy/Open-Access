@@ -1,0 +1,138 @@
+/* ============================================================
+   主题配色
+   ============================================================ */
+:root {
+  --vp-c-brand-1: #3b6cf6;
+  --vp-c-brand-2: #2f5be0;
+  --vp-c-brand-3: #2a52cc;
+  --vp-c-brand-soft: rgba(59, 108, 246, 0.14);
+}
+
+/* 双栏对照需要更宽的内容区 */
+@media (min-width: 1280px) {
+  .VPDoc .content-container,
+  .VPDoc.has-aside .content-container {
+    max-width: 860px !important;
+  }
+}
+
+/* ============================================================
+   原文 / 译文 双栏对照卡片
+   ============================================================ */
+.bi-pair {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  margin: 20px 0;
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 12px;
+  background: var(--vp-c-bg-soft);
+  overflow: hidden;
+  transition: border-color 0.25s ease;
+}
+
+.bi-pair:hover {
+  border-color: var(--vp-c-brand-1);
+}
+
+.vp-doc .bi-pair p.bi-col {
+  margin: 0;
+  padding: 14px 18px 16px;
+  font-size: 14.5px;
+  line-height: 1.8;
+  text-align: justify;
+  overflow-wrap: anywhere;
+}
+
+.vp-doc .bi-pair p.bi-en {
+  border-right: 1px solid var(--vp-c-divider);
+  font-size: 14px;
+  color: var(--vp-c-text-1);
+  text-align: left; /* 英文窄栏两端对齐会出现过大词间距，改为左对齐 */
+  hyphens: auto;
+}
+
+.vp-doc .bi-pair p.bi-col::before {
+  display: block;
+  margin-bottom: 9px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  line-height: 1;
+}
+
+.vp-doc .bi-pair p.bi-en::before {
+  content: 'EN · 原文';
+  color: var(--vp-c-text-3);
+}
+
+.vp-doc .bi-pair p.bi-zh::before {
+  content: '中文 · 译文';
+  color: var(--vp-c-brand-1);
+}
+
+/* 窄屏改为上下堆叠 */
+@media (max-width: 860px) {
+  .bi-pair {
+    grid-template-columns: 1fr;
+  }
+
+  .vp-doc .bi-pair p.bi-en {
+    border-right: none;
+    border-bottom: 1px solid var(--vp-c-divider);
+  }
+
+  .vp-doc .bi-pair p.bi-col {
+    padding: 12px 14px 14px;
+    font-size: 14px;
+  }
+}
+
+/* ============================================================
+   表格、公式等细节优化
+   ============================================================ */
+.vp-doc table {
+  font-size: 13.5px;
+}
+
+.vp-doc th {
+  white-space: nowrap;
+}
+
+/* 行内公式不要撑破布局 */
+.vp-doc mjx-container {
+  overflow-x: auto;
+  overflow-y: hidden;
+  max-width: 100%;
+}
+
+/* 首页 feature 卡片链接样式 */
+.VPHome .VPFeature {
+  transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.VPHome .VPFeature:hover {
+  transform: translateY(-2px);
+  border-color: var(--vp-c-brand-1);
+}
+
+/* 首页标题字号略收，避免桌面端换行断字 */
+.VPHero .name {
+  font-size: clamp(30px, 3.4vw, 46px) !important;
+  line-height: 1.3 !important;
+}
+
+.VPHero .text {
+  font-size: clamp(26px, 3vw, 38px) !important;
+  line-height: 1.35 !important;
+}
+
+/* 首页标题字号略收，避免桌面端换行断字 */
+.VPHero .name {
+  font-size: clamp(30px, 3.4vw, 46px) !important;
+  line-height: 1.3 !important;
+}
+
+.VPHero .text {
+  font-size: clamp(26px, 3vw, 38px) !important;
+  line-height: 1.35 !important;
+}
