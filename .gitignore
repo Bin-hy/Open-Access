@@ -4,6 +4,7 @@ node_modules/
 # vitepress build output & cache
 site/.vitepress/dist/
 site/.vitepress/cache/
+site/.vitepress/.temp/
 .vitepress/dist/
 .vitepress/cache/
 

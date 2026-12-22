@@ -40,7 +40,7 @@ features:
 
 | 序号 | 文献 | 期刊 / DOI | 主题 |
 |---|---|---|---|
-| 1 | Post-Acquisition Operating Performance of Acquiring Firms following Cross-Border Mergers and Acquisitions | *Economies* 2024, 12(7), 172 · [10.3390/economies12070172](https://doi.org/10.3390/economies12070172) | 跨国并购（国际商务）与收购方财务绩效 |
+| 1 | Post-Acquisition Operating Performance of Acquiring Firms following Cross-Border Mergers and Acquisitions | *Economies* 2024, 12(7), 172 · [10.3390/economies12070172](https://doi.org/10.3390/economies12070172) | 跨国并购与收购方财务绩效 |
 | 2 | Decentralized Data and Artificial Intelligence Orchestration for Transparent and Efficient SMEs Trade Financing | *JRFM* 2024, 17(1), 38 · [10.3390/jrfm17010038](https://doi.org/10.3390/jrfm17010038) | 中小企业贸易融资（金融）与全球供应链 |
 
 ## 快速导航
