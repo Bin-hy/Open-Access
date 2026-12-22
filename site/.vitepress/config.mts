@@ -32,7 +32,7 @@ export default defineConfig({
         items: [
           { text: '首页', link: '/' },
           { text: '检索与选文说明', link: '/overview' },
-          { text: '小结（299 字）', link: '/summary' }
+          { text: '小结', link: '/summary' }
         ]
       },
       {
