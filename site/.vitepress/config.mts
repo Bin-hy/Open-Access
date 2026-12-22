@@ -3,7 +3,7 @@ import { bilingualPlugin } from './bilingual'
 
 export default defineConfig({
   lang: 'zh-CN',
-  title: '国际商务与金融文献精读',
+  title: '金融英文文献精读',
   description: '两篇开放获取（CC BY 4.0）英文论文的原文 · 译文逐段对照精读',
   base: '/',
   cleanUrls: true,

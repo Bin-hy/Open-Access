@@ -1,4 +1,4 @@
-# 国际商务与金融英文文献精读 · 原文 / 译文对照
+# 金融英文文献精读 · 原文 / 译文对照
 
 <p>
   <a href="https://papers-yzt.gataccay.com"><img alt="在线网站" src="https://img.shields.io/badge/在线网站-papers--yzt.gataccay.com-3b6cf6?style=flat-square"></a>
