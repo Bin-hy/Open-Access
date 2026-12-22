@@ -2,9 +2,9 @@
 layout: home
 
 hero:
-  name: 国际商务与金融文献精读
-  text: 原文 · 译文 逐段对照
-  tagline: 叶子彤——课程作业
+  name: 叶子彤 · 课程作业
+  text: 国际商务与金融文献精读
+  tagline: 两篇开放获取论文｜原文译文对照 + 300 字小结
   image:
     src: /hero.svg
     alt: 原文与译文对照

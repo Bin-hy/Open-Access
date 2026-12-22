@@ -82,7 +82,7 @@ export default defineConfig({
     outlineTitle: '本页目录',
     footer: {
       message: '原文版权归原作者所有，以 CC BY 4.0 许可发表；中文译文以 CC BY 4.0 共享。',
-      copyright: 'Built with VitePress · Deployed on Cloudflare Pages'
+      copyright: '© 2026 叶子彤 · 课程作业 · Built with VitePress'
     }
   }
 })
